@@ -1,0 +1,1 @@
+{"name":"Lavender Sudoku","short_name":"Sudoku","description":"Lavender Sudoku with candidate analysis","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f6f2fc","theme_color":"#f3edff","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
